@@ -1,0 +1,16 @@
+# Audio Producer Studio Toolkit (Python 3.11+)
+# Install with: uv venv .producer-venv --python 3.11 && uv pip install --python .producer-venv/bin/python -r scripts/producer/requirements.txt
+
+# Tier 1: Analysis, DSP & Mastering
+pedalboard>=0.9.20
+matchering>=2.1.0
+pyloudnorm>=0.2.0
+librosa>=0.11.0
+scipy>=1.14.0
+numpy>=2.0.0
+soundfile>=0.13.0
+yt-dlp>=2025.0.0
+mutagen>=1.47.0
+
+# Tier 2: AI 4-Stem Separation (Apple Silicon MPS / CPU)
+demucs>=4.1.0
