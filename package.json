@@ -1,0 +1,30 @@
+{
+  "name": "moc-local-player",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build",
+    "tauri": "node scripts/tauri.mjs",
+    "app": "node scripts/tauri.mjs dev",
+    "bundle": "node scripts/tauri.mjs build",
+    "check:rust": "node scripts/cargo.mjs check",
+    "fixtures": "node scripts/fixtures.mjs",
+    "test": "node scripts/cargo.mjs test"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.8.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.8.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "~5.9.2",
+    "vite": "^6.4.0",
+    "@vitejs/plugin-react": "^4.7.0"
+  }
+}

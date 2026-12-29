@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.tools/
+.local/
+src-tauri/target/
+mộc.app/
+*.dmg
+file_mp3/*
+!file_mp3/.gitkeep
+.producer-venv/
+.producer-tmp/
+__pycache__/
+*.pyc
+prompt.md
+xem-theme.html
+.DS_Store
